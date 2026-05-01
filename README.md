@@ -211,6 +211,4 @@ If you like this project:
 📢 Share it
 
 ---
-
-
 > 💬 *"Understanding misinformation is the first step to defeating it."*
